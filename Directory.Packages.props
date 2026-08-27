@@ -19,7 +19,7 @@
 
   <!-- Third-party packages -->
   <ItemGroup>
-    <PackageVersion Include="MiniExcel" Version="1.45.0" />
+    <PackageVersion Include="MiniExcel" Version="1.46.0" />
   </ItemGroup>
 
   <!-- Test packages -->
